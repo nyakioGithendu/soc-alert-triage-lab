@@ -25,3 +25,8 @@ Timestamp: 2025-03-14 03:12:04
 2. Checked for multiple failed attempts before success.
 3. Checked IP reputation using OSINT.
 4. Verified whether VPN usage is common for this user.
+
+## 5. MITRE ATT&CK Mapping
+Tactic: Initial Access
+Technique: Valid Accounts
+Technique ID: T1078
