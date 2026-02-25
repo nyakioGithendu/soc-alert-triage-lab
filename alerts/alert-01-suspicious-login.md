@@ -12,3 +12,16 @@ Source Network Address: 185.203.116.45
 Authentication Package: Negotiate
 MFA Status: Success
 Timestamp: 2025-03-14 03:12:04
+
+## 3. Initial Triage Questions
+- Has user travelled recently?
+- Has this IP been seen before?
+- Any failed attempts prior?
+- Is device fingerprint known?
+
+
+## 4. Investigation Steps
+1. Reviewed historical login patterns.
+2. Checked for multiple failed attempts before success.
+3. Checked IP reputation using OSINT.
+4. Verified whether VPN usage is common for this user.
