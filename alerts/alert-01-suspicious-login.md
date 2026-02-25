@@ -41,3 +41,11 @@ Possible legitimate explanations:
 Risk indicators:
 - Login time unusual (03:12 AM).
 - First time seen from this country.
+
+## 7. Escalation Decision
+
+Escalated to Tier 2 for further investigation.
+
+## 8. Justification
+
+Successful authentication from a high-risk geographic location outside normal user behavior, combined with unusual login time, increases likelihood of credential compromise.
