@@ -30,3 +30,14 @@ Timestamp: 2025-03-14 03:12:04
 Tactic: Initial Access
 Technique: Valid Accounts
 Technique ID: T1078
+
+## 6. False Positive Analysis
+
+Possible legitimate explanations:
+- User travelling internationally.
+- User using corporate VPN exit node.
+- IP geolocation database inaccuracy.
+
+Risk indicators:
+- Login time unusual (03:12 AM).
+- First time seen from this country.
