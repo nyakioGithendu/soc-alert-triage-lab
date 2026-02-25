@@ -49,3 +49,9 @@ Escalated to Tier 2 for further investigation.
 ## 8. Justification
 
 Successful authentication from a high-risk geographic location outside normal user behavior, combined with unusual login time, increases likelihood of credential compromise.
+
+## 9. Detection Improvement Ideas
+
+- Implement geolocation anomaly baseline detection.
+- Flag impossible travel scenarios.
+- Add IP reputation scoring enrichment.
